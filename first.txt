@@ -1,0 +1,5 @@
+ ID= SPI-2023
+Name= Asif
+ID -23000104891
+Name : Saif agmad
+Dep : CS
